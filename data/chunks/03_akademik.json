@@ -1,0 +1,30 @@
+[
+  {
+    "id": "chunk-009",
+    "title": "Sistem KRS (Kartu Rencana Studi) di Universitas Gunadarma",
+    "content": "Kartu Rencana Studi (KRS) adalah dokumen resmi yang berisi daftar mata kuliah yang akan diambil oleh mahasiswa pada semester berikutnya. Di Universitas Gunadarma, pengisian KRS dilakukan secara online melalui portal StudentSite (studentsite.gunadarma.ac.id). Proses pengisian KRS biasanya dilakukan menjelang semester baru dengan periode yang telah ditentukan oleh BAAK (Biro Administrasi Akademik dan Kemahasiswaan).\n\nMahasiswa diwajibkan mengisi KRS sesuai dengan beban studi yang direkomendasikan oleh Dosen Penasehat Akademik (PA). Jumlah SKS yang dapat diambil per semester biasanya antara 18-24 SKS untuk mahasiswa normal, dengan minimum 12 SKS. Mahasiswa dengan IPK tertentu dapat mengajukan pengambilan SKS lebih banyak. KRS yang sudah disetujui oleh Dosen PA dan diinput ke sistem tidak dapat diubah setelah periode pengisian ditutup, kecuali ada perpanjangan waktu seperti yang sering diumumkan oleh BAAK.\n\nPembayaran uang kuliah (UKT/SPP) merupakan syarat mutlak sebelum KRS dapat dicetak. Pembayaran dilakukan melalui Virtual Account (VA) yang telah ditetapkan untuk setiap mahasiswa. Batas akhir pembayaran dan cetak KRS biasanya diumumkan melalui website BAAK dan StudentSite. Jika mahasiswa tidak mengisi KRS dalam periode yang ditentukan, maka dianggap tidak mengambil mata kuliah pada semester tersebut (cuti akademik otomatis).",
+    "category": "Akademik",
+    "source": "https://studentsite.gunadarma.ac.id"
+  },
+  {
+    "id": "chunk-010",
+    "title": "Sistem KHS, IPS, dan IPK di Universitas Gunadarma",
+    "content": "Kartu Hasil Studi (KHS) adalah dokumen yang berisi rekapitulasi nilai mata kuliah yang telah ditempuh mahasiswa pada suatu semester. Di Universitas Gunadarma, KHS dapat diakses secara online melalui portal StudentSite. KHS memuat informasi lengkap meliputi kode mata kuliah, nama mata kuliah, bobot SKS, nilai huruf, dan bobot nilai.\n\nSistem penilaian di UG menggunakan skala huruf dengan bobot sebagai berikut: A (4.0), A- (3.7), B+ (3.3), B (3.0), B- (2.7), C+ (2.3), C (2.0), D (1.0), dan E (0.0). Nilai D dan E dinyatakan tidak lulus (T) dan mahasiswa wajib mengulang mata kuliah tersebut.\n\nIndeks Prestasi Semester (IPS) dihitung dari rata-rata tertimbang bobot nilai dikali SKS untuk semua mata kuliah dalam satu semester. Indeks Prestasi Kumulatif (IPK) adalah rata-rata tertimbang dari seluruh mata kuliah yang telah ditempuh hingga semester terakhir. IPK minimum untuk dapat mengajukan skripsi/TA adalah 2.00. Mahasiswa dengan IPK di bawah 2.00 selama dua semester berturut-turut dapat dikenakan sanksi akademik hingga Drop Out (DO). Untuk lulus dengan predikat Cum Laude, mahasiswa umumnya harus memiliki IPK minimal 3.50 dengan masa studi tidak melebihi batas yang ditentukan.",
+    "category": "Akademik",
+    "source": "https://studentsite.gunadarma.ac.id"
+  },
+  {
+    "id": "chunk-011",
+    "title": "Sistem SKS dan Beban Studi di Universitas Gunadarma",
+    "content": "Sistem Kredit Semester (SKS) merupakan satuan yang digunakan untuk mengukur beban studi mahasiswa di Universitas Gunadarma. Setiap mata kuliah memiliki bobot SKS tertentu yang menunjukkan jumlah jam kegiatan pembelajaran per minggu. Satu SKS setara dengan 50 menit kegiatan tatap muka per minggu selama 16 minggu (1 semester), ditambah kegiatan praktikum, tugas mandiri, dan belajar.\n\nUntuk program Sarjana (S1), total SKS yang harus ditempuh bervariasi antara 144-160 SKS tergantung program studi. Program Diploma (D3) membutuhkan sekitar 110-120 SKS. Program Magister (S2) umumnya membutuhkan 36-42 SKS, sementara Program Doktor (S3) membutuhkan sekitar 40-46 SKS.\n\nBeban studi per semester untuk mahasiswa S1 normal adalah 18-24 SKS. Mahasiswa dengan IPK ≥ 3.00 dapat mengajukan beban studi lebih berat hingga maksimal 24 SKS. Sebaliknya, mahasiswa dengan IPK < 2.00 dibatasi hanya dapat mengambil maksimal 18 SKS. Mahasiswa yang mengambil kurang dari 12 SKS dalam satu semester dianggap tidak aktif (part-time) dan dapat mempengaruhi status kemahasiswaan serta hak akses fasilitas kampus.",
+    "category": "Akademik",
+    "source": "https://gunadarma.ac.id"
+  },
+  {
+    "id": "chunk-012",
+    "title": "UKT dan SPP di Universitas Gunadarma",
+    "content": "Uang Kuliah Tunggal (UKT) dan Sumbangan Pembinaan Pendidikan (SPP) adalah komponen biaya pendidikan yang wajib dibayarkan oleh mahasiswa Universitas Gunadarma setiap semester. UKT merupakan biaya yang mencakup seluruh komponen pembiayaan pendidikan, sedangkan SPP adalah iuran bulanan untuk operasional pendidikan.\n\nBesaran UKT/SPP di UG bervariasi tergantung pada program studi dan jenjang pendidikan. Program studi Kedokteran dan Farmasi umumnya memiliki UKT yang lebih tinggi dibandingkan program studi lainnya. UKT untuk program S1 berkisar antara beberapa juta hingga belasan juta rupiah per semester, tergantung fakultas dan program studi.\n\nPembayaran UKT/SPP dilakukan melalui Virtual Account (VA) bank yang telah ditunjuk oleh universitas. Setiap mahasiswa mendapatkan nomor VA yang unik dan bersifat tetap selama masa studi. Batas akhir pembayaran biasanya diumumkan oleh BAAK sebelum periode pengisian KRS. Mahasiswa yang belum melunasi pembayaran tidak dapat mencetak KRS dan mengakses layanan akademik lainnya. Universitas juga menyediakan fasilitas cicilan dan beasiswa bagi mahasiswa yang membutuhkan bantuan finansial.",
+    "category": "Akademik",
+    "source": "https://studentsite.gunadarma.ac.id"
+  }
+]

@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #ffffff;
+  --color-foreground: #1A1025;
+  --color-primary: #7B2D8E;
+  --color-primary-light: #9B4DAE;
+  --color-primary-dark: #5C1A6E;
+  --color-surface: #F8F5FB;
+  --color-surface-hover: #F0EAF5;
+  --color-accent: #9333EA;
+  --color-border: #E4D9F5;
+  --color-text-secondary: #5A4D6B;
+  --color-text-muted: #8A7E9A;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border) transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+input:focus, textarea:focus, button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Panduan Student Site (UG-SS) Universitas Gunadarma",
+    "content": "Universitas Gunadarma Student Site (UG-SS) adalah aplikasi yang hanya diperuntukkan bagi mahasiswa Universitas Gunadarma. UG-SS dapat diakses melalui alamat studentsite.gunadarma.ac.id. Sistem ini menggunakan satu akun untuk semua kepentingan akses di lingkungan aplikasi Universitas Gunadarma. Didukung oleh aplikasi dan infrastruktur yang handal, UG-SS dapat diakses dari mana saja secara online. Akses semua informasi yang terkait dengan perkuliahan melalui fasilitas ini. Segala pelanggaran terhadap penyalahgunaan akses terhadap aplikasi ini akan ditindak sesuai dengan hukum dan peraturan yang berlaku. Apabila mempunyai kendala dalam mengakses Student Site, silahkan hubungi BAPSI Universitas Gunadarma melalui Help Desk.",
+    "category": "Sistem Informasi",
+    "source": "https://studentsite.gunadarma.ac.id/"
+  },
+  {
+    "title": "Fitur-Fitur Student Site (UG-SS)",
+    "content": "Student Site (UG-SS) Universitas Gunadarma menyediakan berbagai fitur untuk mendukung kegiatan akademik mahasiswa: (1) Akademik - Rangkuman Nilai untuk melihat nilai perkuliahan, Daftar Sidang untuk mendaftar sidang tugas akhir, dan Upload Foto untuk keperluan identitas; (2) Perpustakaan - Bebas Perpustakaan untuk mengurus surat bebas perpustakaan, dan Paper Depository untuk menyimpan dan mengakses paper akademik; (3) Surat Keterangan - Pembuatan Surat Keterangan berbagai jenis yang dibutuhkan mahasiswa; (4) BAAK - Jadwal Kuliah dan Jadwal Ujian yang dapat diakses melalui Student Site; (5) Portfolio Mahasiswa - Tugas dan Seminar untuk dokumentasi kegiatan akademik; (6) Blog Komunitas - Pengisian Blog untuk berbagai topik seperti Perbankan, Fotografi, dll.",
+    "category": "Sistem Informasi",
+    "source": "https://studentsite.gunadarma.ac.id/"
+  },
+  {
+    "title": "Login dan Aktivasi Student Site",
+    "content": "Untuk mengakses Student Site (studentsite.gunadarma.ac.id), mahasiswa perlu login menggunakan username dan password yang telah diaktivasi. Halaman login tersedia di menu LOGIN pada navigasi utama. Login memerlukan username, password, dan verifikasi captcha. Jika mengalami kesulitan login, mahasiswa dapat menghubungi Help Desk BAPSI. Untuk aktivasi akun, tersedia menu AKTIVASI di navigasi utama Student Site. Mahasiswa baru perlu mengaktivasi akun terlebih dahulu sebelum dapat mengakses seluruh fitur Student Site. Informasi aktivasi biasanya diberikan saat PKKMB (Pengenalan Kehidupan Kampus bagi Mahasiswa Baru). Pastikan untuk menjaga keamanan akun dan tidak membagikan password kepada pihak lain.",
+    "category": "Sistem Informasi",
+    "source": "https://studentsite.gunadarma.ac.id/"
+  },
+  {
+    "title": "Layanan Terkait Student Site",
+    "content": "Student Site terintegrasi dengan berbagai layanan digital Universitas Gunadarma. Link terkait yang tersedia di Student Site meliputi: UG Website (gunadarma.ac.id), UG BAAK (baak.gunadarma.ac.id), UG Library (perpustakaan.gunadarma.ac.id), dan UG BAPSI. Layanan digital yang terintegrasi meliputi: Virtual Class (v-class.gunadarma.ac.id) untuk perkuliahan daring, E-Learning untuk pembelajaran online, Portfolio untuk dokumentasi akademik, dan Help Desk untuk bantuan teknis. Blog komunitas yang tersedia meliputi: Warta Warga, Robotika, Fotografi, Arsitektur, Banking, Pasar Modal, Ekonomi Syariah, dan Pajak. Untuk kontak dan bantuan, mahasiswa dapat menghubungi BAPSI Universitas Gunadarma melalui Help Desk.",
+    "category": "Sistem Informasi",
+    "source": "https://studentsite.gunadarma.ac.id/"
+  }
+]

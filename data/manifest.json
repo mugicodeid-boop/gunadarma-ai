@@ -1,0 +1,136 @@
+{
+  "name": "Gunadarma AI Knowledge Base",
+  "description": "RAG knowledge base untuk asisten akademik Universitas Gunadarma",
+  "version": "1.1.0",
+  "created": "2026-06-17",
+  "updated": "2026-06-17",
+  "language": "id",
+  "total_chunks": 66,
+  "categories": [
+    "Profil Kampus",
+    "Program Studi",
+    "Akademik",
+    "Kemahasiswaan",
+    "Fasilitas",
+    "Kontak",
+    "Pendaftaran",
+    "Sistem Informasi",
+    "Kalender Akademik",
+    "Peraturan",
+    "BAAK",
+    "Jadwal",
+    "FAQ"
+  ],
+  "files": [
+    {
+      "filename": "01_profil_kampus.json",
+      "category": "Profil Kampus",
+      "chunk_count": 4,
+      "description": "Sejarah, visi misi, akreditasi, dan struktur kepemimpinan Universitas Gunadarma"
+    },
+    {
+      "filename": "02_program_studi.json",
+      "category": "Program Studi",
+      "chunk_count": 4,
+      "description": "Daftar lengkap fakultas dan program studi D3, S1, S2, S3"
+    },
+    {
+      "filename": "03_akademik.json",
+      "category": "Akademik",
+      "chunk_count": 4,
+      "description": "Sistem KRS, KHS, SKS, IPS, IPK, UKT/SPP"
+    },
+    {
+      "filename": "04_peraturan_akademik.json",
+      "category": "Peraturan",
+      "chunk_count": 4,
+      "description": "Syarat wisuda, cuti akademik, DO, skripsi/TA"
+    },
+    {
+      "filename": "05_kemahasiswaan.json",
+      "category": "Kemahasiswaan",
+      "chunk_count": 3,
+      "description": "Beasiswa, UKM, organisasi, career center, LSP"
+    },
+    {
+      "filename": "06_kalender_akademik.json",
+      "category": "Kalender Akademik",
+      "chunk_count": 3,
+      "description": "Kalender akademik 2025/2026, jadwal perkuliahan dan ujian"
+    },
+    {
+      "filename": "07_fasilitas.json",
+      "category": "Fasilitas",
+      "chunk_count": 4,
+      "description": "Perpustakaan, laboratorium, VClass, HPC, kampus Depok"
+    },
+    {
+      "filename": "08_kontak_lokasi.json",
+      "category": "Kontak",
+      "chunk_count": 2,
+      "description": "Alamat, kontak, dan lokasi seluruh kampus UG"
+    },
+    {
+      "filename": "09_pendaftaran.json",
+      "category": "Pendaftaran",
+      "chunk_count": 3,
+      "description": "Panduan PMB, jalur masuk, tips memilih program studi"
+    },
+    {
+      "filename": "10_sistem_informasi.json",
+      "category": "Sistem Informasi",
+      "chunk_count": 4,
+      "description": "StudentSite, VClass, BAAK online, akun dan keamanan"
+    },
+    {
+      "filename": "11_baak_prosedur.json",
+      "category": "BAAK",
+      "chunk_count": 5,
+      "description": "Profil BAAK, prosedur daftar ulang, cuti akademik, menu layanan, daftar mata kuliah"
+    },
+    {
+      "filename": "12_baak_jadwal.json",
+      "category": "Jadwal",
+      "chunk_count": 4,
+      "description": "Struktur kalender akademik, jadwal perkuliahan, dosen wali, koordinator mata kuliah"
+    },
+    {
+      "filename": "13_baak_faq.json",
+      "category": "FAQ",
+      "chunk_count": 5,
+      "description": "FAQ BAAK: KRS, cuti akademik, pindah lokasi/jurusan, pengecekan nilai, ujian"
+    },
+    {
+      "filename": "14_studentsite_panduan.json",
+      "category": "Sistem Informasi",
+      "chunk_count": 4,
+      "description": "Panduan Student Site UG-SS: fitur, login, aktivasi, layanan terkait"
+    },
+    {
+      "filename": "15_baak_pengumuman.json",
+      "category": "BAAK",
+      "chunk_count": 5,
+      "description": "Pengumuman: perpanjangan KRS, pemeliharaan VClass, uji kompetensi LSP, wisuda, pembayaran"
+    },
+    {
+      "filename": "16_baak_download.json",
+      "category": "BAAK",
+      "chunk_count": 3,
+      "description": "Formulir, dokumen, buku pedoman, jadwal uji kompetensi LSP"
+    },
+    {
+      "filename": "17_akademik_lanjutan.json",
+      "category": "Akademik",
+      "chunk_count": 5,
+      "description": "Layanan loket BAAK, situs jurusan, PKKMB, kursus kompetensi, kontak bantuan"
+    }
+  ],
+  "sources": [
+    "https://id.wikipedia.org/wiki/Universitas_Gunadarma",
+    "https://en.wikipedia.org/wiki/Gunadarma_University",
+    "https://gunadarma.ac.id",
+    "https://studentsite.gunadarma.ac.id",
+    "https://baak.gunadarma.ac.id",
+    "https://web.archive.org/web/20250119102402/https://baak.gunadarma.ac.id/"
+  ]
+}

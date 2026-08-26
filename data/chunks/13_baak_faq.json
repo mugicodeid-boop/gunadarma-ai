@@ -1,0 +1,32 @@
+[
+  {
+    "title": "FAQ BAAK - Pertanyaan Umum Akademik",
+    "content": "BAAK Universitas Gunadarma menyediakan halaman FAQ (Frequently Asked Questions) untuk menjawab pertanyaan-pertanyaan umum mahasiswa terkait administrasi akademik. FAQ dapat diakses melalui menu FAQ di situs BAAK Online (baak.gunadarma.ac.id). Beberapa topik yang umum ditanyakan meliputi: prosedur daftar ulang, pengisian KRS, cuti akademik, tidak aktif kuliah, pindah lokasi/waktu kuliah, pindah jurusan, pengecekan nilai, dan pengurusan ujian bentrok. Untuk pertanyaan yang tidak terjawab di FAQ, mahasiswa dapat menghubungi BAAK melalui layanan loket atau livechat. BAPSI (Badan Administrasi dan Pengelolaan Sistem Informasi) juga menyediakan Help Desk untuk kendala teknis terkait akses sistem informasi kampus.",
+    "category": "FAQ",
+    "source": "https://baak.gunadarma.ac.id/"
+  },
+  {
+    "title": "FAQ - Pengisian dan Pencetakan KRS",
+    "content": "Kartu Rencana Studi (KRS) adalah dokumen yang berisi daftar mata kuliah yang akan diambil mahasiswa pada semester berjalan. Pengisian KRS dilakukan secara online melalui Student Site (studentsite.gunadarma.ac.id). Periode pengisian KRS dibagi berdasarkan tingkat: kelas 2, 3, dan 4 mengisi terlebih dahulu, kemudian diikuti oleh kelas 1 dan non-kelas (termasuk batal/ubah/tambah). Batas akhir cetak KRS online ditentukan dalam kalender akademik setiap semester. Mahasiswa yang mengalami kendala dalam pengisian KRS dapat menghubungi dosen wali kelas atau BAAK. Jika terdapat pemeliharaan sistem Student Site, periode pengisian KRS dapat diperpanjang oleh BAAK. Mahasiswa wajib mencetak KRS setelah pengisian selesai sebagai bukti resmi.",
+    "category": "FAQ",
+    "source": "https://baak.gunadarma.ac.id/"
+  },
+  {
+    "title": "FAQ - Cuti Akademik dan Tidak Aktif Kuliah",
+    "content": "Cuti Akademik adalah pembebasan mahasiswa dari kewajiban mengikuti kegiatan akademik selama jangka waktu tertentu, maksimal dua semester. Biaya cuti akademik adalah Rp 500.000 per semester. Mahasiswa harus sudah semester 3 ke atas untuk mengajukan cuti. Tidak Aktif Kuliah adalah status ketika mahasiswa tidak mengikuti kegiatan akademik tanpa mengajukan cuti. Mahasiswa yang tidak aktif perlu mengurus prosedur Aktif Kembali melalui BAAK. Perbedaan utama: cuti akademik adalah proses resmi yang diatur BAAK dengan biaya tertentu, sedangkan tidak aktif kuliah biasanya terjadi karena mahasiswa tidak memenuhi kewajiban akademik tanpa pemberitahuan. Kedua status ini dapat mempengaruhi masa studi mahasiswa.",
+    "category": "FAQ",
+    "source": "https://baak.gunadarma.ac.id/adminAkademik/2"
+  },
+  {
+    "title": "FAQ - Pindah Lokasi, Waktu Kuliah, dan Jurusan",
+    "content": "Universitas Gunadarma memiliki beberapa kampus yang tersebar di berbagai lokasi. Mahasiswa yang ingin pindah lokasi kuliah atau waktu kuliah (misalnya dari kelas pagi ke kelas malam) dapat mengurusnya melalui BAAK. Proses pindah lokasi/waktu kuliah memerlukan pengisian formulir yang tersedia di BAAK. Untuk pindah jurusan atau program studi, mahasiswa juga perlu mengurus melalui BAAK dengan persyaratan tertentu. Informasi lengkap mengenai prosedur dan persyaratan pindah lokasi, waktu kuliah, dan jurusan dapat dilihat pada menu Administrasi Akademik di situs BAAK Online. Mahasiswa disarankan untuk berkonsultasi dengan dosen wali sebelum mengambil keputusan untuk pindah jurusan.",
+    "category": "FAQ",
+    "source": "https://baak.gunadarma.ac.id/adminAkademik/5"
+  },
+  {
+    "title": "FAQ - Pengecekan Nilai dan Ujian",
+    "content": "Pengecekan nilai dapat dilakukan melalui Student Site (studentsite.gunadarma.ac.id) pada menu Rangkuman Nilai. Mahasiswa dapat melihat nilai UTS, UAS, dan nilai akhir setiap mata kuliah. Untuk pengurusan ujian bentrok (jadwal ujian yang bertabrakan), mahasiswa dapat mengakses menu Pengurusan Ujian Bentrok di situs BAAK Online. Ujian Utama dan Ujian Akhir Semester (UAS) memiliki jadwal yang berbeda. Ujian Utama biasanya dilaksanakan sebelum UAS. Jika mahasiswa tidak puas dengan nilai, proses pengecekan dan sanggah nilai dapat dilakukan melalui BAAK. Untuk ujian susulan, informasi diumumkan melalui BAAK Online dan papan pengumuman di kampus.",
+    "category": "FAQ",
+    "source": "https://baak.gunadarma.ac.id/"
+  }
+]
